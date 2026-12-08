@@ -11,6 +11,6 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "web-ext": "^10.8.0"
+    "web-ext": "^10.9.0"
   }
 }
